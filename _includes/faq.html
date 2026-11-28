@@ -1,0 +1,11 @@
+{% if site.faq %}
+<div class="faq">
+    <h2>Questions</h2>
+    {% for item in site.faq %}
+    <div class="faqItem">
+        <h3>{{ item.question }}</h3>
+        <p>{{ item.answer }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endif %}
