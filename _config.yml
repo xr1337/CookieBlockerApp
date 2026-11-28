@@ -1,5 +1,5 @@
 #page title
-page_title                                : "Cookie DNT: Auto-Delete Safari Cookies on iPhone & Mac"  # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+page_title                                : "Cookie DNT: Reject Cookie Popups & Auto-Delete Cookies in Safari"  # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
 
 # App Info
 ios_app_id                                : 1594049656                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
@@ -13,7 +13,7 @@ playstore_link                            :                                     
 app_icon                                  : # assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
 app_name                                  : Cookie DNT Privacy for Safari  # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : "A Safari extension that auto-deletes cookies and site data when you close a tab or on a timer. Pick the sites that forget you and stay logged in everywhere else."  
+app_description                           : "A Safari extension that rejects cookie popups for you, then deletes cookies and site data when you close a tab or on a timer. Pick the sites that get cleaned. iPhone, iPad and Mac."  
 
 enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
 
@@ -35,17 +35,17 @@ youtube_username                          :
 # Feature List                            Edit, add or remove features to be presented.
 features                                  :
 
+  - title                                 : Rejects cookie popups for you
+    description                           : When a site asks you to accept cookies, Cookie DNT picks "Reject". If there's no reject option, the popup is hidden. Pause it for any site.
+    fontawesome_icon_name                 : times-circle
+
   - title                                 : Delete cookies when you close a tab
     description                           : A site's cookies and data are deleted once none of your tabs are on it. Or set a timer, from seconds to hours.
     fontawesome_icon_name                 : clock
 
-  - title                                 : Delete cookies for specific sites
-    description                           : Turn deletion on site by site. Sites you leave off keep their cookies, so you stay logged in.
+  - title                                 : Pick which sites get cleaned
+    description                           : Turn deletion on site by site, so you stay logged in elsewhere. Or auto-delete everywhere except an allow list - wildcards like *.example.com work.
     fontawesome_icon_name                 : magic
-
-  - title                                 : Auto-delete everywhere, with an allow list
-    description                           : Auto-Delete mode clears every site except the ones on your allow list. Wildcards like *.example.com work.
-    fontawesome_icon_name                 : globe
 
   - title                                 : Clears more than cookies
     description                           : Also removes localStorage, sessionStorage and IndexedDB, the other places sites keep data about you.
@@ -71,10 +71,12 @@ faq                                       :
   - question                              : Is there a Cookie AutoDelete for Safari?
     answer                                : Cookie AutoDelete is a Chrome and Firefox extension and isn't available for Safari. Cookie DNT works the same way in Safari - it deletes a site's cookies after you close its tab, and keeps the sites on your allow list.
 
-  - question                              : Does Cookie DNT block ads or cookie banners?
-    answer                                : No. Cookie DNT deletes cookies and site data after you use a site. It doesn't block ads, network requests or cookie consent banners.
+  - question                              : Does Cookie DNT block cookie banners?
+    answer                                : Yes. Since version 2.12, Cookie DNT rejects cookie consent popups for you - it clicks the site's own "Reject" button, or hides the popup when there is none. It works on thousands of sites that use common consent tools. If a site misbehaves, pause it for that site from the extension menu. It uses DuckDuckGo's open-source autoconsent rules (MPL-2.0, github.com/duckduckgo/autoconsent).
 
-# Theme Settings
+  - question                              : Does Cookie DNT block ads?
+    answer                                : No. Cookie DNT rejects cookie popups and deletes cookies and site data. It doesn't block ads, trackers or network requests.
+
 topbar_color                              : "#000000"
 topbar_transparency                       : 0.1
 topbar_title_color                        : "#ffffff"
