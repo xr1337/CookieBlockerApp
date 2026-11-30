@@ -9,9 +9,9 @@ en:
   short: "Short answer:"
   more: More guides
   hub_title: Safari cookie guides
-  hub_intro: How to clear cookies, delete them automatically, in Safari on iPhone, iPad and Mac. Written by the developer of Cookie DNT.
+  hub_intro: How to clear cookies, delete them automatically, and deal with cookie popups in Safari on iPhone, iPad and Mac. Written by the developer of Cookie DNT.
   cta_title: Let Safari do this for you
-  cta_text: Cookie DNT deletes a site's cookies when you close its tab. Only for the sites you pick. iPhone, iPad and Mac.
+  cta_text: Cookie DNT rejects cookie popups, then deletes a site's cookies when you close its tab. Only for the sites you pick. iPhone, iPad and Mac.
   cta_button: Download on the App Store
   other_langs: Other languages
 de:
@@ -24,9 +24,9 @@ de:
   short: "Kurz gesagt:"
   more: Weitere Anleitungen
   hub_title: Safari-Cookie-Anleitungen
-  hub_intro: So löschst du Cookies in Safari auf iPhone, iPad und Mac, automatisch oder von Hand. Geschrieben vom Entwickler von Cookie DNT.
+  hub_intro: So löschst du Cookies in Safari auf iPhone, iPad und Mac, automatisch oder von Hand, und wirst Cookie-Banner los. Geschrieben vom Entwickler von Cookie DNT.
   cta_title: Lass Safari das für dich erledigen
-  cta_text: Cookie DNT löscht die Cookies einer Website, sobald du ihren Tab schließt. Nur für die Websites, die du auswählst. iPhone, iPad und Mac.
+  cta_text: Cookie DNT lehnt Cookie-Banner für dich ab und löscht die Cookies einer Website, sobald du ihren Tab schließt. Nur für die Websites, die du auswählst. iPhone, iPad und Mac.
   cta_button: Im App Store laden
   other_langs: Andere Sprachen
 fr:
@@ -39,9 +39,9 @@ fr:
   short: "En bref :"
   more: Autres guides
   hub_title: Guides cookies Safari
-  hub_intro: Comment effacer les cookies dans Safari sur iPhone, iPad et Mac, automatiquement ou à la main. Écrit par le développeur de Cookie DNT.
+  hub_intro: Comment effacer les cookies dans Safari sur iPhone, iPad et Mac, automatiquement ou à la main, et se débarrasser des bandeaux cookies. Écrit par le développeur de Cookie DNT.
   cta_title: Laissez Safari s'en charger
-  cta_text: Cookie DNT supprime les cookies d'un site quand vous fermez son onglet. Uniquement pour les sites que vous choisissez. iPhone, iPad et Mac.
+  cta_text: Cookie DNT refuse les bandeaux cookies à votre place, puis supprime les cookies d'un site quand vous fermez son onglet. Uniquement pour les sites que vous choisissez. iPhone, iPad et Mac.
   cta_button: Télécharger dans l'App Store
   other_langs: Autres langues
 nl:
@@ -54,9 +54,9 @@ nl:
   short: "Kort antwoord:"
   more: Meer handleidingen
   hub_title: Safari-cookiehandleidingen
-  hub_intro: Zo verwijder je cookies in Safari op iPhone, iPad en Mac, automatisch of met de hand. Geschreven door de ontwikkelaar van Cookie DNT.
+  hub_intro: Zo verwijder je cookies in Safari op iPhone, iPad en Mac, automatisch of met de hand, en ben je af van cookiemeldingen. Geschreven door de ontwikkelaar van Cookie DNT.
   cta_title: Laat Safari het voor je doen
-  cta_text: Cookie DNT verwijdert de cookies van een site zodra je het tabblad sluit. Alleen voor de sites die jij kiest. iPhone, iPad en Mac.
+  cta_text: Cookie DNT weigert cookiemeldingen voor je en verwijdert de cookies van een site zodra je het tabblad sluit. Alleen voor de sites die jij kiest. iPhone, iPad en Mac.
   cta_button: Download in de App Store
   other_langs: Andere talen
 ja:
@@ -69,9 +69,9 @@ ja:
   short: "結論："
   more: その他のガイド
   hub_title: Safari の Cookie ガイド
-  hub_intro: iPhone・iPad・Mac の Safari で Cookie を削除する方法、自動で削除する方法をまとめました。Cookie DNT の開発者が書いています。
+  hub_intro: iPhone・iPad・Mac の Safari で Cookie を削除する方法、自動で削除する方法、Cookie バナーへの対処法をまとめました。Cookie DNT の開発者が書いています。
   cta_title: Safari に任せましょう
-  cta_text: Cookie DNT は、タブを閉じるとそのサイトの Cookie を削除します。対象は自分で選んだサイトだけ。iPhone・iPad・Mac 対応。
+  cta_text: Cookie DNT は Cookie バナーを自動で拒否し、タブを閉じるとそのサイトの Cookie を削除します。対象は自分で選んだサイトだけ。iPhone・iPad・Mac 対応。
   cta_button: App Store でダウンロード
   other_langs: 他の言語
 it:
@@ -84,9 +84,9 @@ it:
   short: "In breve:"
   more: Altre guide
   hub_title: Guide ai cookie di Safari
-  hub_intro: Come cancellare i cookie in Safari su iPhone, iPad e Mac, in automatico o a mano. Scritto dallo sviluppatore di Cookie DNT.
+  hub_intro: Come cancellare i cookie in Safari su iPhone, iPad e Mac, in automatico o a mano, e liberarsi dei banner dei cookie. Scritto dallo sviluppatore di Cookie DNT.
   cta_title: Lascia che Safari lo faccia per te
-  cta_text: Cookie DNT elimina i cookie di un sito quando chiudi il suo pannello. Solo per i siti che scegli tu. iPhone, iPad e Mac.
+  cta_text: Cookie DNT rifiuta i banner dei cookie al posto tuo, poi elimina i cookie di un sito quando chiudi il suo pannello. Solo per i siti che scegli tu. iPhone, iPad e Mac.
   cta_button: Scarica su App Store
   other_langs: Altre lingue
 pl:
@@ -99,8 +99,8 @@ pl:
   short: "W skrócie:"
   more: Więcej poradników
   hub_title: Poradniki o cookies w Safari
-  hub_intro: Jak usuwać pliki cookie w Safari na iPhonie, iPadzie i Macu, ręcznie lub automatycznie. Napisane przez twórcę Cookie DNT.
+  hub_intro: Jak usuwać pliki cookie w Safari na iPhonie, iPadzie i Macu, ręcznie lub automatycznie, i pozbyć się banerów cookies. Napisane przez twórcę Cookie DNT.
   cta_title: Niech Safari zrobi to za Ciebie
-  cta_text: Cookie DNT usuwa pliki cookie witryny, gdy zamkniesz jej kartę. Tylko dla witryn, które wybierzesz. iPhone, iPad i Mac.
+  cta_text: Cookie DNT odrzuca banery cookies za Ciebie, a potem usuwa pliki cookie witryny, gdy zamkniesz jej kartę. Tylko dla witryn, które wybierzesz. iPhone, iPad i Mac.
   cta_button: Pobierz z App Store
   other_langs: Inne języki
