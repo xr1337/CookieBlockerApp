@@ -1,5 +1,6 @@
 ---
 title: How to auto-delete cookies in Safari when you close a tab
+ref: auto-delete
 description: Safari has no "delete cookies on close" setting. Here are the three workarounds on iPhone, iPad and Mac, and which one keeps you logged in.
 date: 2026-11-30
 summary: Safari can't delete cookies automatically when you close a tab or quit. Your options are Private Browsing (deletes everything, logs you out of everything), clearing history by hand, or a Safari extension like Cookie DNT that deletes cookies only for the sites you pick.

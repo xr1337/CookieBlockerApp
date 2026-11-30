@@ -49,7 +49,7 @@ description: "Safari extension for iPhone, iPad and Mac that rejects cookie popu
 <section class="wrap section">
   <h2>Guides</h2>
   <div class="cards">
-  {% for g in site.guides limit: 6 %}
+  {% assign en_guides = site.guides | where_exp: 'g', 'g.lang == nil' %}{% for g in en_guides limit: 6 %}
     <a class="card" href="{{ g.url | relative_url }}"><h3>{{ g.title }}</h3><p>{{ g.description }}</p></a>
   {% endfor %}
   </div>

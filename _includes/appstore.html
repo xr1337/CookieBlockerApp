@@ -1,3 +1,4 @@
 {%- assign ct = page.slug | default: page.url | replace: '/', '-' | replace: '.html', '' | strip -%}
 {%- if ct == '-' or ct == '' or ct == '-index' %}{% assign ct = 'home' %}{% endif -%}
+{%- if page.lang and page.lang != 'en' %}{% assign ct = page.lang | append: '-' | append: ct %}{% endif -%}
 <a class="{{ include.class | default: 'btn' }}" href="{{ site.appstore_base }}&ct=web-{{ ct | truncate: 30, '' }}" rel="noopener">{{ include.label | default: 'Download on the App Store' }}</a>

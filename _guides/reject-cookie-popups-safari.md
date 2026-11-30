@@ -1,5 +1,6 @@
 ---
 title: How to stop cookie popups in Safari automatically
+ref: reject-popups
 description: Cookie consent popups on iPhone, iPad and Mac - what Safari can do, what extensions do, and the difference between hiding and rejecting.
 date: 2026-11-30
 summary: Safari has no setting to stop cookie consent popups. A Safari extension can either hide them (your choice is never sent) or click the site's own "Reject" button for you. Cookie DNT rejects them, then deletes the site's cookies when you leave.

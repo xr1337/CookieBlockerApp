@@ -2,13 +2,6 @@
 layout: default
 title: Safari cookie guides for iPhone, iPad and Mac
 description: Step-by-step guides to clearing, auto-deleting and controlling cookies and cookie popups in Safari on iPhone, iPad and Mac.
+ref: hub
 ---
-<section class="wrap prose">
-  <h1>Safari cookie guides</h1>
-  <p>How to clear cookies, delete them automatically, and deal with cookie popups in Safari on iPhone, iPad and Mac. Written by the developer of Cookie DNT.</p>
-  <div class="cards">
-  {% for g in site.guides %}
-    <a class="card" href="{{ g.url | relative_url }}"><h2>{{ g.title }}</h2><p>{{ g.description }}</p></a>
-  {% endfor %}
-  </div>
-</section>
+{% include hub.html %}

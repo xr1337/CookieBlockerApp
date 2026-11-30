@@ -1,8 +1,9 @@
+{%- assign t = site.data.i18n[page.lang | default: 'en'] -%}
 <aside class="cta">
   <img src="{{ '/assets/appicon-192.png' | relative_url }}" width="64" height="64" alt="Cookie DNT app icon" loading="lazy">
   <div>
-    <p class="cta-title">Let Safari do this for you</p>
-    <p>Cookie DNT rejects cookie popups, then deletes a site's cookies when you close its tab. Only for the sites you pick. iPhone, iPad and Mac.</p>
-    {% include appstore.html %}
+    <p class="cta-title">{{ t.cta_title }}</p>
+    <p>{{ t.cta_text }}</p>
+    {% include appstore.html label=t.cta_button %}
   </div>
 </aside>

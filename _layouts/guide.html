@@ -1,21 +1,25 @@
 ---
 layout: default
 ---
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign hub = '/guides/' -%}{%- if lang != 'en' %}{% assign hub = '/' | append: lang | append: '/guides/' %}{% endif -%}
 <article class="wrap prose">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> / <a href="{{ '/guides/' | relative_url }}">Guides</a></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">{{ t.home }}</a> / <a href="{{ hub | relative_url }}">{{ t.guides }}</a></nav>
   <h1>{{ page.title }}</h1>
-  <p class="meta">Updated <time datetime="{{ page.last_modified_at | default: page.date | date: '%Y-%m-%d' }}">{{ page.last_modified_at | default: page.date | date: '%B %-d, %Y' }}</time> · by <a href="{{ site.author.url }}">{{ site.author.name }}</a>, developer of Cookie DNT</p>
-  {% if page.summary %}<p class="answer"><strong>Short answer:</strong> {{ page.summary }}</p>{% endif %}
+  <p class="meta">{{ t.updated }} <time datetime="{{ page.last_modified_at | default: page.date | date: '%Y-%m-%d' }}">{{ page.last_modified_at | default: page.date | date: '%Y-%m-%d' }}</time> · {{ t.by }} <a href="{{ site.author.url }}">{{ site.author.name }}</a>, {{ t.dev }}</p>
+  {% if page.summary %}<p class="answer"><strong>{{ t.short }}</strong> {{ page.summary }}</p>{% endif %}
   {{ content }}
   {% include cta.html %}
-  <h2>More guides</h2>
+  <h2>{{ t.more }}</h2>
   <ul class="related">
-  {% for g in site.guides %}{% unless g.url == page.url %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a></li>{% endunless %}{% endfor %}
+  {% for g in site.guides %}{% assign glang = g.lang | default: 'en' %}{% if glang == lang and g.url != page.url %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a></li>{% endif %}{% endfor %}
   </ul>
+  {% include lang-links.html %}
 </article>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
- {"@type":"ListItem","position":1,"name":"Home","item":"{{ '/' | absolute_url }}"},
- {"@type":"ListItem","position":2,"name":"Guides","item":"{{ '/guides/' | absolute_url }}"},
+ {"@type":"ListItem","position":1,"name":{{ t.home | jsonify }},"item":"{{ '/' | absolute_url }}"},
+ {"@type":"ListItem","position":2,"name":{{ t.guides | jsonify }},"item":"{{ hub | absolute_url }}"},
  {"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ page.url | absolute_url }}"}]}
 </script>

@@ -1,5 +1,6 @@
 ---
 title: How to clear cookies on iPhone and iPad (Safari)
+ref: clear-iphone
 description: Clear all Safari cookies, or only one site's, on iPhone and iPad - with the exact menu paths for iOS 18 and later and for older versions.
 date: 2026-11-30
 summary: To clear all cookies, go to Settings > Apps > Safari > Advanced > Website Data > Remove All Website Data. To clear one site, search for it on the same screen and swipe left. On iOS 17 and earlier, start at Settings > Safari instead.

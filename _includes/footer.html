@@ -9,5 +9,10 @@
       <a href="https://github.com/xr1337">GitHub</a>
       <a href="mailto:{{ site.email_address }}">Contact</a>
     </p>
+    <p class="links" aria-label="Guides in other languages">
+      {%- for l in site.data.i18n %}{% if l[0] != 'en' %}
+      <a href="{{ '/' | append: l[0] | append: '/guides/' | relative_url }}" hreflang="{{ l[0] }}" lang="{{ l[0] }}">{{ l[1].guides }} · {{ l[1].name }}</a>
+      {%- endif %}{% endfor %}
+    </p>
   </div>
 </footer>

@@ -2,6 +2,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
+  {%- if page.ref -%}
+  {%- assign alts = site.guides | concat: site.pages | where: 'ref', page.ref -%}
+  {%- if alts.size > 1 %}
+  {%- for a in alts %}
+  <link rel="alternate" hreflang="{{ a.lang | default: 'en' }}" href="{{ a.url | absolute_url }}">
+  {%- if a.lang == nil or a.lang == 'en' %}
+  <link rel="alternate" hreflang="x-default" href="{{ a.url | absolute_url }}">{% endif %}
+  {%- endfor %}
+  {%- endif %}
+  {%- endif %}
   <meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">
   <link rel="icon" type="image/png" href="{{ '/assets/appicon-192.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/appicon-192.png' | relative_url }}">
