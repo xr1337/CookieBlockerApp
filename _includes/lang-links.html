@@ -1,0 +1,9 @@
+{%- comment -%} Visible links to the same page in other languages (page.ref groups translations). {%- endcomment -%}
+{%- if page.ref -%}
+{%- assign alts = site.guides | concat: site.pages | where: 'ref', page.ref -%}
+{%- if alts.size > 1 -%}
+<p class="fine lang-links">{{ site.data.i18n[page.lang | default: 'en'].other_langs }}:
+{% for a in alts %}{% assign al = a.lang | default: 'en' %}{% unless a.url == page.url %} <a href="{{ a.url | relative_url }}" hreflang="{{ al }}" lang="{{ al }}">{{ site.data.i18n[al].name }}</a>{% endunless %}{% endfor %}
+</p>
+{%- endif -%}
+{%- endif -%}

@@ -1,143 +1,82 @@
-#page title
-page_title                                : "Cookie DNT: Auto-Delete Safari Cookies on iPhone & Mac"  # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+title: Cookie DNT
+tagline: Reject cookie popups & auto-delete cookies in Safari
+description: "Cookie DNT is a Safari extension for iPhone, iPad and Mac. It rejects cookie popups for you, then deletes cookies and site data when you close a tab or on a timer - only for the sites you pick."
+url: https://cookie.sufiyanyasa.com
+lang: en_US
+logo: /assets/appicon.png
+image: /assets/appicon.png
+twitter:
+  username: sufiyanyasa
+  card: summary
+author:
+  name: Sufiyan Yasa
+  url: https://sufiyanyasa.com
+social:
+  name: Sufiyan Yasa
+  links:
+    - https://twitter.com/sufiyanyasa
+    - https://github.com/xr1337
 
-# App Info
-ios_app_id                                : 1594049656                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
-ios_app_country                           : us                                        # Required outside USA. Enter 2 letter country code as in https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+# App
+ios_app_id: 1594049656
+app_name: Cookie DNT Privacy for Safari
+app_price: "4.99"           # USD, keep in sync with App Store (used in schema.org Offer)
+# Campaign token: each page appends &ct=web-<page> so App Store Connect > Acquisition > Campaigns shows which page sold.
+appstore_base: https://apps.apple.com/app/apple-store/id1594049656?pt=570857&mt=8
+email_address: me@sufiyanyasa.com
 
-appstore_link                             : https://apps.apple.com/app/apple-store/id1594049656?pt=570857&ct=cookie-sufiyanyasa-com&mt=8                                           # Automatically populates if not set and if iOS app ID is set. Otherwise enter manually.
-playstore_link                            :                                           # Enter Google Play Store URL.
-  #presskit_download_link                    : https://emilbaehr.com                                          # Enter a link to downloadable file or (e.g. public Dropbox link to a .zip file).
-                                                                                      # Or upload your press kit file to assets and set path accordingly (e.g. "assets/your_press_kit.zip").
+features:
+  - title: Rejects cookie popups for you
+    description: When a site asks you to accept cookies, Cookie DNT picks "Reject". If there's no reject option, the popup is hidden. Pause it for any site.
+  - title: Deletes cookies when you close a tab
+    description: A site's cookies and data are deleted once none of your tabs are on it. Or set a timer, from seconds to hours.
+  - title: You pick which sites get cleaned
+    description: Turn deletion on site by site, so you stay logged in elsewhere. Or auto-delete everywhere except an allow list - wildcards like *.example.com work.
+  - title: Clears more than cookies
+    description: Also removes localStorage, sessionStorage and IndexedDB, the other places sites keep data about you.
+  - title: No tracking
+    description: Cookie DNT doesn't track your browsing. Your site lists stay on your devices and your iCloud.
+  - title: iPhone, iPad and Mac
+    description: Your site lists sync with iCloud, so every device deletes the same cookies.
 
-app_icon                                  : # assets/appicon.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
-app_name                                  : Cookie DNT Privacy for Safari  # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : "A Safari extension that auto-deletes cookies and site data when you close a tab or on a timer. Pick the sites that forget you and stay logged in everywhere else."  
-
-enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
-
-
-
-# Information About Yourself
-your_name                                 : Sufiyan Yasa
-your_link                                 : https://sufiyanyasa.com
-your_city                                 : Malaysia
-email_address                             : me@sufiyanyasa.com
-facebook_username                         :
-instagram_username                        :
-twitter_username                          : sufiyanyasa
-github_username                           : xr1337
-youtube_username                          :
-
-
-
-# Feature List                            Edit, add or remove features to be presented.
-features                                  :
-
-  - title                                 : Delete cookies when you close a tab
-    description                           : A site's cookies and data are deleted once none of your tabs are on it. Or set a timer, from seconds to hours.
-    fontawesome_icon_name                 : clock
-
-  - title                                 : Delete cookies for specific sites
-    description                           : Turn deletion on site by site. Sites you leave off keep their cookies, so you stay logged in.
-    fontawesome_icon_name                 : magic
-
-  - title                                 : Auto-delete everywhere, with an allow list
-    description                           : Auto-Delete mode clears every site except the ones on your allow list. Wildcards like *.example.com work.
-    fontawesome_icon_name                 : globe
-
-  - title                                 : Clears more than cookies
-    description                           : Also removes localStorage, sessionStorage and IndexedDB, the other places sites keep data about you.
-    fontawesome_icon_name                 : broom
-
-  - title                                 : No tracking
-    description                           : Cookie DNT doesn't track your browsing. Your site lists stay on your devices and your iCloud.
-    fontawesome_icon_name                 : user-secret
-
-  - title                                 : iPhone, iPad and Mac
-    description                           : Your site lists sync with iCloud, so every device deletes the same cookies.
-    fontawesome_icon_name                 : sync
-
-# FAQ                                     Questions people search for; rendered below the features.
-faq                                       :
-
-  - question                              : Does Safari delete cookies automatically?
-    answer                                : Safari limits some tracking cookies, but it has no setting to delete a site's cookies when you close its tab or after a set time. Clearing history removes everything at once, including the logins you want to keep. Cookie DNT deletes cookies automatically, only for the sites you choose.
-
-  - question                              : How do I delete cookies for one site in Safari?
-    answer                                : By hand, on iPhone and iPad go to Settings > Apps > Safari > Advanced > Website Data (Settings > Safari on iOS 17 and earlier); on Mac go to Safari > Settings > Privacy > Manage Website Data. Cookie DNT does this for you every time you leave the site.
-
-  - question                              : Is there a Cookie AutoDelete for Safari?
-    answer                                : Cookie AutoDelete is a Chrome and Firefox extension and isn't available for Safari. Cookie DNT works the same way in Safari - it deletes a site's cookies after you close its tab, and keeps the sites on your allow list.
-
-  - question                              : Does Cookie DNT block ads or cookie banners?
-    answer                                : No. Cookie DNT deletes cookies and site data after you use a site. It doesn't block ads, network requests or cookie consent banners.
-
-# Theme Settings
-topbar_color                              : "#000000"
-topbar_transparency                       : 0.1
-topbar_title_color                        : "#ffffff"
-
-cover_image                               : assets/headerimage.png                    # Replace with alternative image path or image URL.
-cover_overlay_color                       : "#363b3d"
-cover_overlay_transparency                : 0.8
-
-device_color                              : black                                     # Set to: blue, black, yellow, coral or white.
-
-body_background_color                     : "#ffffff"
-
-link_color                                : "#1d63ea"
-
-app_title_color                           : "#ffffff"
-app_price_color                           : "#ffffff"
-app_description_color                     : "#ffffff"
-
-feature_title_color                       : "#000000"
-feature_text_color                        : "#666666"
-
-feature_icons_foreground_color            : "#1d63ea"
-feature_icons_background_color            : "#e6e6e6"
-
-social_icons_foreground_color             : "#666666"
-social_icons_background_color             : "#e6e6e6"
-
-footer_text_color                         : "#666666"
-
-
-
-
-
-
-
-
-
-
-
-
+faq:
+  - question: Does Safari delete cookies automatically?
+    answer: Safari limits some tracking cookies, but it has no setting to delete a site's cookies when you close its tab or after a set time. Clearing history removes everything at once, including the logins you want to keep. Cookie DNT deletes cookies automatically, only for the sites you choose.
+  - question: How do I delete cookies for one site in Safari?
+    answer: By hand, on iPhone and iPad go to Settings > Apps > Safari > Advanced > Website Data (Settings > Safari on iOS 17 and earlier); on Mac go to Safari > Settings > Privacy > Manage Website Data. Cookie DNT does this for you every time you leave the site.
+  - question: Is there a Cookie AutoDelete for Safari?
+    answer: Cookie AutoDelete is a Chrome and Firefox extension and isn't available for Safari. Cookie DNT works the same way in Safari - it deletes a site's cookies after you close its tab, and keeps the sites on your allow list.
+  - question: Does Cookie DNT block cookie banners?
+    answer: Yes. Since version 2.12, Cookie DNT rejects cookie consent popups for you - it clicks the site's own "Reject" button, or hides the popup when there is none. It works on thousands of sites that use common consent tools, though not every site. If a site misbehaves, pause it for that site from the extension menu. It uses DuckDuckGo's open-source autoconsent rules (MPL-2.0).
+  - question: Does Cookie DNT block ads?
+    answer: No. Cookie DNT rejects cookie popups and deletes cookies and site data. It doesn't block ads, trackers or network requests.
+  - question: Will I get logged out of sites?
+    answer: Only on sites you turn cleaning on for. Leave your bank, email and other logins off the list (or on the allow list in Block All mode) and they stay signed in.
 
 ####################################################
-### Jekyll Configuration. No need to touch this. ###
+### Jekyll configuration
 ####################################################
-
-# Set the Sass partials directory, as we're using @imports
 sass:
-  style: :compressed # You might prefer to minify using :compressed
+  style: compressed
 
-# Exclude these files from your production _site
-exclude:
-  - LICENSE
-  - README.md
-  - CNAME
+exclude: [LICENSE, README.md, CNAME, Makefile, Gemfile, Gemfile.lock, .sass-cache, .bundle]
 
 collections:
   pages:
     output: true
     permalink: /:path/
+  guides:
+    output: true
+    permalink: /guides/:path/
 
-url: https://cookie.sufiyanyasa.com
+defaults:
+  - scope: { type: pages }
+    values: { seo: { type: WebPage } }
+  - scope: { type: guides }
+    values: { layout: guide, seo: { type: Article } }
+
 plugins:
   - jekyll-sitemap
+  - jekyll-seo-tag
 
-# Markdown rendering
 markdown: kramdown
