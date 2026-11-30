@@ -1,3 +1,74 @@
 ---
 layout: default
+title: "Auto-Delete Cookies in Safari for iPhone, iPad & Mac"
+description: "Safari extension for iPhone, iPad and Mac that auto-deletes cookies and site data when you close a tab - only for the sites you pick. A Cookie AutoDelete for Safari."
 ---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Safari extension · iPhone, iPad &amp; Mac</p>
+      <h1>Auto-delete cookies in Safari when you close a tab</h1>
+      <p class="lead">Safari can't forget a site when you leave it. Cookie DNT can. When you close a site's tab, it deletes that site's cookies and stored data. You choose which sites, so you stay logged in everywhere else.</p>
+      <div class="hero-cta">
+        {% include appstore.html %}
+        <a class="btn btn-ghost" href="#how">How it works</a>
+      </div>
+      <p class="fine">One-time purchase. No account, no tracking.</p>
+    </div>
+    <img class="shot" src="{{ '/assets/app-screen.jpg' | relative_url }}" width="560" height="1212" alt="Cookie DNT in Safari: 38 cookies deleted on nytimes.com, with a Clean up Cookies Now button" fetchpriority="high">
+  </div>
+</section>
+
+<section class="wrap section" id="how">
+  <h2>What Cookie DNT does</h2>
+  <div class="grid">
+    {% for f in site.features %}
+    <div class="feature"><h3>{{ f.title }}</h3><p>{{ f.description }}</p></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>Why not just use Safari's settings?</h2>
+  <p>Safari can clear all your cookies, or block them all. It can't delete one site's cookies when you leave it. That's the gap Cookie DNT fills.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">Clear History</th><th scope="col">Private Browsing</th><th scope="col">Block All Cookies</th><th scope="col">Cookie DNT</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Deletes cookies automatically</th><td>No</td><td>Yes</td><td>-</td><td>Yes</td></tr>
+      <tr><th scope="row">Keeps the logins you want</th><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
+      <tr><th scope="row">Choose sites one by one</th><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
+      <tr><th scope="row">Sites still work normally</th><td>Yes</td><td>Yes</td><td>Often break</td><td>Yes</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="fine">Cookie DNT doesn't block ads or trackers. Pair it with a content blocker if you want that.</p>
+</section>
+
+<section class="wrap section">
+  <h2>Guides</h2>
+  <div class="cards">
+  {% assign en_guides = site.guides | where_exp: 'g', 'g.lang == nil' %}{% for g in en_guides limit: 6 %}
+    <a class="card" href="{{ g.url | relative_url }}"><h3>{{ g.title }}</h3><p>{{ g.description }}</p></a>
+  {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section faq">
+  <h2>Questions</h2>
+  {% for item in site.faq %}
+  <details><summary>{{ item.question }}</summary><p>{{ item.answer }}</p></details>
+  {% endfor %}
+</section>
+
+<section class="wrap section">{% include cta.html %}</section>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"SoftwareApplication","name":{{ site.app_name | jsonify }},"operatingSystem":"iOS, iPadOS, macOS","applicationCategory":"UtilitiesApplication",
+  "description":{{ site.description | jsonify }},"url":"{{ '/' | absolute_url }}","downloadUrl":"https://apps.apple.com/app/id{{ site.ios_app_id }}",
+  "image":"{{ '/assets/appicon.png' | absolute_url }}","author":{"@type":"Person","name":{{ site.author.name | jsonify }},"url":"{{ site.author.url }}"},
+  "offers":{"@type":"Offer","price":"{{ site.app_price }}","priceCurrency":"USD"}},
+ {"@type":"FAQPage","mainEntity":[{% for item in site.faq %}{"@type":"Question","name":{{ item.question | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ item.answer | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+]}
+</script>
