@@ -16,6 +16,7 @@ summary: Cookie AutoDelete only exists for Chrome and Firefox. In Safari, Cookie
 | Delete only chosen sites (greylist style) | Yes | Yes (Selective mode) |
 | Clears localStorage and IndexedDB | Yes | Yes |
 | Timer-based cleanup | Yes | Yes, seconds to hours |
+| Rejects cookie popups | No | Yes |
 | iPhone and iPad | No | Yes |
 | Syncs settings between devices | No | Yes, via iCloud |
 

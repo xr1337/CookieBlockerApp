@@ -1,11 +1,18 @@
 ---
 layout: page
 title: What's New
-description: Release history of Cookie DNT (formerly Cookie Blocker), the Safari extension that auto-deletes cookies.
+description: Release history of Cookie DNT (formerly Cookie Blocker), the Safari extension that rejects cookie popups and auto-deletes cookies.
 ---
 
 # Cookie DNT changelog
 What's new in each version of Cookie DNT, the Safari extension for iPhone, iPad and Mac. The app was previously called Cookie Blocker.
+
+## Version 2.12 (latest)
+New: Reject cookie popups
+
+When a site asks you to accept cookies, Cookie DNT now picks "Reject" for you, or hides the popup if it can't. Then it deletes what's left, as before.
+
+Turn it off in Settings, or pause it for one site from the extension menu in Safari. [How it works](/guides/reject-cookie-popups-safari/).
 
 ## Version 2.6
 Changes:
