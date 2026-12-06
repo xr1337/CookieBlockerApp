@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Terms of Use
-description: "Terms of use for Cookie DNT, the Safari extension that auto-deletes cookies."
+description: "Terms of use for Cookie DNT, the Safari extension that rejects cookie popups and deletes cookies."
 ---
 
 **Last updated**
