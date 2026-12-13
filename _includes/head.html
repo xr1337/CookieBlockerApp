@@ -1,7 +1,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
+  {%- assign seo_page_title = page.seo_title | default: page.title | default: site.title -%}
+  {%- assign seo_full_title = seo_page_title | append: " | " | append: site.title -%}
+  {%- if seo_page_title == site.title %}
+  <title>{{ site.title }} | {{ site.tagline }}</title>
+  {%- elsif seo_full_title.size <= 60 %}
+  <title>{{ seo_full_title }}</title>
+  {%- else %}
+  <title>{{ seo_page_title }}</title>
+  {%- endif %}
+  {% seo title=false %}
   {%- if page.ref -%}
   {%- assign alts = site.guides | concat: site.pages | where: 'ref', page.ref -%}
   {%- if alts.size > 1 %}

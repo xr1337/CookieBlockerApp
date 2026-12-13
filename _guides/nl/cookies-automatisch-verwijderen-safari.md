@@ -1,4 +1,5 @@
 ---
+seo_title: "Cookies automatisch verwijderen in Safari"
 title: Cookies automatisch verwijderen in Safari als je een tabblad sluit
 description: Safari heeft geen instelling "cookies verwijderen bij sluiten". De drie opties op iPhone, iPad en Mac, en welke je ingelogd houdt.
 lang: nl

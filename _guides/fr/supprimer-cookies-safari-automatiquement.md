@@ -1,4 +1,5 @@
 ---
+seo_title: "Supprimer les cookies Safari à la fermeture d'un onglet"
 title: Supprimer automatiquement les cookies Safari à la fermeture d'un onglet
 description: Safari n'a pas de réglage « supprimer les cookies à la fermeture ». Les trois solutions sur iPhone, iPad et Mac, et celle qui vous garde connecté.
 lang: fr

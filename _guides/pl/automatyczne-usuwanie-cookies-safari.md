@@ -1,4 +1,5 @@
 ---
+seo_title: "Automatyczne usuwanie cookies w Safari"
 title: Automatyczne usuwanie plików cookie w Safari po zamknięciu karty
 description: Safari nie ma opcji „usuń cookies po zamknięciu”. Trzy sposoby na iPhonie, iPadzie i Macu – i który pozwala zostać zalogowanym.
 lang: pl
