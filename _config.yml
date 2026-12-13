@@ -4,10 +4,9 @@ description: "Cookie DNT is a Safari extension for iPhone, iPad and Mac. It reje
 url: https://cookie.sufiyanyasa.com
 lang: en_US
 logo: /assets/appicon.png
-image: /assets/appicon.png
 twitter:
   username: sufiyanyasa
-  card: summary
+  card: summary_large_image
 author:
   name: Sufiyan Yasa
   url: https://sufiyanyasa.com
@@ -70,6 +69,9 @@ collections:
     permalink: /guides/:path/
 
 defaults:
+  # Default share image (1200x630) for link previews on social apps and chat
+  - scope: { path: "" }
+    values: { image: /assets/og.png }
   - scope: { type: pages }
     values: { seo: { type: WebPage } }
   - scope: { type: guides }

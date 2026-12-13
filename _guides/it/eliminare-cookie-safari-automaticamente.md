@@ -1,4 +1,5 @@
 ---
+seo_title: "Eliminare i cookie di Safari alla chiusura del pannello"
 title: Eliminare automaticamente i cookie di Safari quando chiudi un pannello
 description: Safari non ha un'opzione "elimina i cookie alla chiusura". Le tre soluzioni su iPhone, iPad e Mac, e quale ti lascia connesso.
 lang: it
