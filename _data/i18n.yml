@@ -13,6 +13,7 @@ en:
   cta_title: Let Safari do this for you
   cta_text: Cookie DNT rejects cookie popups, then deletes a site's cookies when you close its tab. Only for the sites you pick. iPhone, iPad and Mac.
   cta_button: Download on the App Store
+  price: "US$4.99 once in the US, no subscription."
   other_langs: Other languages
 de:
   name: Deutsch
@@ -28,6 +29,7 @@ de:
   cta_title: Lass Safari das für dich erledigen
   cta_text: Cookie DNT lehnt Cookie-Banner für dich ab und löscht die Cookies einer Website, sobald du ihren Tab schließt. Nur für die Websites, die du auswählst. iPhone, iPad und Mac.
   cta_button: Im App Store laden
+  price: "Einmalig 4,99 US$ in den USA, kein Abo."
   other_langs: Andere Sprachen
 fr:
   name: Français
@@ -43,6 +45,7 @@ fr:
   cta_title: Laissez Safari s'en charger
   cta_text: Cookie DNT refuse les bandeaux cookies à votre place, puis supprime les cookies d'un site quand vous fermez son onglet. Uniquement pour les sites que vous choisissez. iPhone, iPad et Mac.
   cta_button: Télécharger dans l'App Store
+  price: "4,99 $ US en achat unique aux États-Unis, sans abonnement."
   other_langs: Autres langues
 nl:
   name: Nederlands
@@ -58,6 +61,7 @@ nl:
   cta_title: Laat Safari het voor je doen
   cta_text: Cookie DNT weigert cookiemeldingen voor je en verwijdert de cookies van een site zodra je het tabblad sluit. Alleen voor de sites die jij kiest. iPhone, iPad en Mac.
   cta_button: Download in de App Store
+  price: "Eenmalig US$ 4,99 in de VS, geen abonnement."
   other_langs: Andere talen
 ja:
   name: 日本語
@@ -73,6 +77,7 @@ ja:
   cta_title: Safari に任せましょう
   cta_text: Cookie DNT は Cookie バナーを自動で拒否し、タブを閉じるとそのサイトの Cookie を削除します。対象は自分で選んだサイトだけ。iPhone・iPad・Mac 対応。
   cta_button: App Store でダウンロード
+  price: "米国では買い切り4.99ドル。サブスクリプションなし。"
   other_langs: 他の言語
 it:
   name: Italiano
@@ -88,6 +93,7 @@ it:
   cta_title: Lascia che Safari lo faccia per te
   cta_text: Cookie DNT rifiuta i banner dei cookie al posto tuo, poi elimina i cookie di un sito quando chiudi il suo pannello. Solo per i siti che scegli tu. iPhone, iPad e Mac.
   cta_button: Scarica su App Store
+  price: "4,99 USD una tantum negli USA, nessun abbonamento."
   other_langs: Altre lingue
 pl:
   name: Polski
@@ -103,4 +109,5 @@ pl:
   cta_title: Niech Safari zrobi to za Ciebie
   cta_text: Cookie DNT odrzuca banery cookies za Ciebie, a potem usuwa pliki cookie witryny, gdy zamkniesz jej kartę. Tylko dla witryn, które wybierzesz. iPhone, iPad i Mac.
   cta_button: Pobierz z App Store
+  price: "Jednorazowo 4,99 USD w USA, bez subskrypcji."
   other_langs: Inne języki

@@ -1,5 +1,7 @@
 <footer class="site-footer">
   <div class="wrap">
+    {%- assign fl = page.lang | default: 'en' %}{% assign ft = site.data.i18n[fl] %}
+    <p class="footer-buy">{{ ft.price }} {% include appstore.html class="footer-store" label=ft.cta_button %}</p>
     <p><strong>Cookie DNT</strong> - a Safari extension for iPhone, iPad and Mac. Made by <a href="{{ site.author.url }}">{{ site.author.name }}</a> in Malaysia.</p>
     <p class="links">
       <a href="{{ '/guides/' | relative_url }}">Guides</a>
