@@ -3,6 +3,15 @@ title: How to clear cookies in Safari on Mac
 description: Remove all cookies, or only one website's, in Safari on macOS - and how to make Safari forget chosen sites automatically.
 date: 2026-11-30
 summary: In Safari on Mac, go to Safari > Settings > Privacy > Manage Website Data. Select a site and click Remove, or click Remove All to clear every cookie. Your browsing history isn't touched.
+faq:
+  - q: "How do I reset cookies in Safari on a Mac?"
+    a: "Safari has no single reset button. Go to Safari > Settings > Privacy > Manage Website Data and click Remove All. Every site starts fresh, and your history and bookmarks stay."
+  - q: "How do I delete cookies on a MacBook?"
+    a: "The steps are the same on every Mac, including MacBook Air and MacBook Pro: Safari > Settings > Privacy > Manage Website Data, then Remove All. Chrome and Firefox keep their own cookies, so clear those in each browser's settings."
+  - q: "Will clearing cookies log me out?"
+    a: "Yes. Removing a site's cookies signs you out of it and resets its preferences and cart. To stay signed in elsewhere, remove only the sites you need to."
+  - q: "Does clearing cookies delete my passwords?"
+    a: "No. Saved passwords live in the Passwords app and iCloud Keychain, not in cookies. You'll need to sign in again, but your saved password will still autofill."
 ---
 
 ## Clear all cookies (keep history)

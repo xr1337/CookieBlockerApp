@@ -3,6 +3,13 @@ title: How to delete cookies for one site in Safari
 description: Remove a single website's cookies in Safari on iPhone, iPad and Mac without logging out of everything else.
 date: 2026-11-30
 summary: On iPhone and iPad, go to Settings > Apps > Safari > Advanced > Website Data, search for the site and swipe left to delete. On Mac, go to Safari > Settings > Privacy > Manage Website Data, select the site and click Remove.
+faq:
+  - q: "How do I clear cookies for just one website in Safari?"
+    a: "On Mac: Safari > Settings > Privacy > Manage Website Data, search for the site, select it and click Remove. On iPhone or iPad: Settings > Apps > Safari > Advanced > Website Data, search, then swipe left and tap Delete."
+  - q: "Will deleting one site's cookies log me out of other sites?"
+    a: "No. Only the site you remove is affected. Every other site keeps its cookies and stays signed in."
+  - q: "Why does the site still remember me after I delete its cookies?"
+    a: "It may store data under a subdomain such as www. or shop., or you may still have its tab open. Remove every matching entry, close the site's tabs, then reload."
 ---
 
 Clearing all cookies to fix one misbehaving site logs you out of everything. Here's how to target just one.
