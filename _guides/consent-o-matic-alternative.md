@@ -1,7 +1,7 @@
 ---
 title: "Consent-O-Matic alternative for Safari"
 description: "Looking for a Consent-O-Matic alternative? Cookie DNT vs Consent-O-Matic: cookie popups, deleting cookies, devices and price."
-date: 2026-12-15
+date: 2026-12-14
 summary: "Consent-O-Matic handles cookie popups. Cookie DNT also rejects popups, and then deletes a site's cookies and storage when you close its tab, only for the sites you pick. US$4.99 once, no subscription."
 faq:
   - q: "Is there a Consent-O-Matic alternative for Safari?"

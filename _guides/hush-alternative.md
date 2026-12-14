@@ -1,7 +1,7 @@
 ---
 title: "Hush alternative for Safari"
 description: "Looking for a Hush alternative? Cookie DNT vs Hush: cookie popups, deleting cookies, devices and price."
-date: 2026-12-15
+date: 2026-12-14
 summary: "Hush handles cookie popups. Cookie DNT also rejects popups, and then deletes a site's cookies and storage when you close its tab, only for the sites you pick. US$4.99 once, no subscription."
 faq:
   - q: "Does Hush delete cookies?"
