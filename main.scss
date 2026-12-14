@@ -58,5 +58,6 @@ thead th{font-size:15px}
 .related li{margin:.4em 0}
 .site-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:15px}
 .site-footer a{color:var(--muted)}
+.footer-buy{display:flex;flex-wrap:wrap;gap:12px;align-items:center;color:var(--ink,inherit)}.site-footer .footer-store{color:#fff;background:#111;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:600}.cta-price{font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:16px}
 @media (max-width:760px){.hero-grid{grid-template-columns:1fr}.shot{max-height:420px}.cta{flex-direction:column}}
